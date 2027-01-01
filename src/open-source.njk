@@ -8,13 +8,13 @@ title: Open Source Work
 </section>
 
 <section id="contributions" class="section">
-    {% for topic in contributions.topics %}
-        <section id="{{ topic.name| slug }}" class="mb-40">
-            <h2>{{ topic.name }}</h2>
-            {% for project in topic.projects %}
+    {% for topicName, topicItems in contributions.items | groupby("topic") %}
+        <section id="{{ topicName | slug }}" class="mb-40">
+            <h2>{{ topicName }}</h2>
+            {% for projectName, projectItems in topicItems | groupby("project") %}
                 <div class="mb-40">
-                    <h3>{{ project.name }}</h3>
-                    {% for item in project.items %}
+                    <h3>{{ projectName }}</h3>
+                    {% for item in projectItems %}
                         <p class="mb-20">
                             <span class="badge badge-{{ item.type }}">
                                 {{ "Issue" if item.type == "issue" else "MR" }}

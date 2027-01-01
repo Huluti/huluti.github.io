@@ -480,6 +480,17 @@ b {
   }
 }
 
+.repo-name {
+  font-family: monospace;
+  font-size: 0.9em;
+  color: #888888;
+  margin: 0 4px;
+}
+
+.related-link {
+  white-space: nowrap;
+}
+
 /* Buttons */
 
 a.btn {
