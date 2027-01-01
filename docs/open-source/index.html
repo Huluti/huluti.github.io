@@ -1,182 +1,263 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hugo Posnic - Open Source Work </title>
-    
-    <meta name="description" content="Portfolio of Hugo Posnic, independent developer in Toulouse.">
-    <meta property="og:title" content="Hugo Posnic - Open Source Work">
-    <meta property="og:description" content="Portfolio of Hugo Posnic, independent developer in Toulouse.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://hugo-posnic.fr/open-source/">
-    <meta property="og:image" content="https://hugo-posnic.fr/assets/img/favicon.png">
-    <meta name="twitter:card" content="summary">
-    <meta name="theme-color" content="#5199eb">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="icon" href="/assets/img/favicon.png">
-    <link rel="stylesheet" href="/assets/main.css">
-    <link rel="alternate" hreflang="fr" href="https://hugo-posnic.fr/">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hugo Posnic - Open Source Work</title>
+
+    <meta
+      name="description"
+      content="Portfolio of Hugo Posnic, independent developer in Toulouse."
+    />
+    <meta property="og:title" content="Hugo Posnic - Open Source Work" />
+    <meta
+      property="og:description"
+      content="Portfolio of Hugo Posnic, independent developer in Toulouse."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hugo-posnic.fr/open-source/" />
+    <meta
+      property="og:image"
+      content="https://hugo-posnic.fr/assets/img/favicon.png"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#5199eb" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="/assets/img/favicon.png" />
+    <link rel="stylesheet" href="/assets/main.css" />
+    <link rel="alternate" hreflang="fr" href="https://hugo-posnic.fr/" />
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
     <div id="wrapper">
-        <header id="header" class="section section-bg">
-            <h1><a href="/">Hugo Posnic</a></h1>
-            <ul>
-                <li><a href="/#projets">Projects</a></li>
-                <li><a href="/open-source">Open Source</a></li>
-                <li><a href="/contact">Contact</a></li>
-            </ul>
-        </header>
+      <header id="header" class="section section-bg">
+        <h1><a href="/">Hugo Posnic</a></h1>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="/#projets">Projects</a></li>
+            <li><a href="/open-source" aria-current="page">Open Source</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
 
-        <main id="content">
-            
-<section id="content-header" class="section section-bg">
-    <h2>Open Source Work</h2>
-</section>
-
-<section id="contributions" class="section">
-    
-        <section id="linux-linux-mobile" class="mb-40">
-            <h2>Linux / Linux Mobile</h2>
-            
-                <div class="mb-40">
-                    <h3>GNOME</h3>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-issue">
-                                Issue
-                            </span>
-                            <span class="repo-name">gnome-control-center</span>
-                            <a href="https://gitlab.gnome.org/GNOME/gnome-control-center/-/work_items/3701">UI: Wifi listing cropped on borders/shadows lost</a>
-                            
-                        </p>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-issue">
-                                Issue
-                            </span>
-                            <span class="repo-name">resources</span>
-                            <a href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/work_items/699">Musl incompatibility - Empty applications list in the flatpak version of Resources</a>
-                            
-                                → fixed by <a class="related-link" href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/merge_requests/705">resources!705</a>
-                            
-                        </p>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-mr">
-                                MR
-                            </span>
-                            <span class="repo-name">resources</span>
-                            <a href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/merge_requests/705">Fix musl incompatibility in flatpak by using the flatpak libraries</a>
-                            
-                                → fixes <a class="related-link" href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/work_items/699">resources#699</a>
-                            
-                        </p>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-mr">
-                                MR
-                            </span>
-                            <span class="repo-name">resources</span>
-                            <a href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/merge_requests/706">Add Phosh/Linux Mobile AppIDs in APP_ID_BLOCKLIST</a>
-                            
-                        </p>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-mr">
-                                MR
-                            </span>
-                            <span class="repo-name">gnome-music</span>
-                            <a href="https://gitlab.gnome.org/GNOME/gnome-music/-/merge_requests/486">songsview: fix a TypeError</a>
-                            
-                        </p>
-                    
-                </div>
-            
-                <div class="mb-40">
-                    <h3>Phosh</h3>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-issue">
-                                Issue
-                            </span>
-                            <span class="repo-name">phosh</span>
-                            <a href="https://gitlab.gnome.org/World/Phosh/phosh/-/work_items/1337">&quot;Uninstall&quot; action does nothing for a web app installed with Gnome Web</a>
-                            
-                        </p>
-                    
-                </div>
-            
-                <div class="mb-40">
-                    <h3>Nura</h3>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-issue">
-                                Issue
-                            </span>
-                            <span class="repo-name">pmaports</span>
-                            <a href="https://gitlab.postmarketos.org/postmarketOS/pmaports/-/work_items/4797">Empty applications list in GNOME Settings and Ressources (at least)</a>
-                            
-                                → fixed by <a class="related-link" href="https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/106204">aports!106204</a>
-                            
-                        </p>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-mr">
-                                MR
-                            </span>
-                            <span class="repo-name">pmaports</span>
-                            <a href="https://gitlab.postmarketos.org/postmarketOS/pmaports/-/merge_requests/9153">main/postmarketos-config-nftables: add rule for localsend</a>
-                            
-                        </p>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-issue">
-                                Issue
-                            </span>
-                            <span class="repo-name">duranium-build</span>
-                            <a href="https://gitlab.postmarketos.org/postmarketOS/pmaports/-/work_items/4767">udisks/phosh prompting to open sysext and confext loopback devices on boot</a>
-                            
-                        </p>
-                    
-                </div>
-            
-                <div class="mb-40">
-                    <h3>Alpine Linux</h3>
-                    
-                        <p class="mb-20">
-                            <span class="badge badge-mr">
-                                MR
-                            </span>
-                            <span class="repo-name">aports</span>
-                            <a href="https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/106204">community/gnome-control-center: depend on malcontent</a>
-                            
-                                → fixes <a class="related-link" href="https://gitlab.postmarketos.org/postmarketOS/pmaports/-/work_items/4797">pmaports#4797</a>
-                            
-                        </p>
-                    
-                </div>
-            
+      <main id="content">
+        <section id="content-header" class="section section-bg">
+          <h2>Open Source Work</h2>
         </section>
-    
-</section>
 
-        </main>
+        <section id="contributions" class="section">
+          <section id="linux-linux-mobile" class="mb-40">
+            <h2>Linux / Linux Mobile</h2>
 
-        <footer id="footer" class="section section-bg">
-            <p>© 2027 Hugo Posnic, All rights reserved.</p>
-            <div>
-                <a rel="me" href="https://mastodon.social/@hugoposnic" target="_blank" rel="noopener"><img src="/assets/img/social/mastodon.svg" height="24" width="24" alt="Mastodon"></a>
-                <a href="https://www.linkedin.com/in/hugoposnic" target="_blank" rel="noopener"><img src="/assets/img/social/linkedin.svg" height="24" width="24" alt="LinkedIn"></a>
-                <a href="https://codeberg.org/hugoposnic" target="_blank" rel="noopener"><img src="/assets/img/social/codeberg.svg" height="24" width="24" alt="Codeberg"></a>
-                <a href="https://gitlab.com/Huluti/" target="_blank" rel="noopener"><img src="/assets/img/social/gitlab.svg" height="24" width="24" alt="Gitlab"></a>
-                <a href="https://github.com/Huluti" target="_blank" rel="noopener"><img src="/assets/img/social/github.svg" height="24" width="24" alt="GitHub"></a>
+            <div class="oss-project mb-40">
+              <h3>GNOME <span class="count">5</span></h3>
+
+              <p class="oss-item">
+                <span class="badge badge-issue"> Issue </span>
+                <span class="repo-name">gnome-control-center</span>
+                <a
+                  href="https://gitlab.gnome.org/GNOME/gnome-control-center/-/work_items/3701"
+                  >UI: Wifi listing cropped on borders/shadows lost</a
+                >
+              </p>
+
+              <p class="oss-item">
+                <span class="badge badge-issue"> Issue </span>
+                <span class="repo-name">resources</span>
+                <a
+                  href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/work_items/699"
+                  >Musl incompatibility - Empty applications list in the flatpak
+                  version of Resources</a
+                >
+
+                → fixed by
+                <a
+                  class="related-link"
+                  href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/merge_requests/705"
+                  >resources!705</a
+                >
+              </p>
+
+              <p class="oss-item">
+                <span class="badge badge-mr"> MR </span>
+                <span class="repo-name">resources</span>
+                <a
+                  href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/merge_requests/705"
+                  >Fix musl incompatibility in flatpak by using the flatpak
+                  libraries</a
+                >
+
+                → fixes
+                <a
+                  class="related-link"
+                  href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/work_items/699"
+                  >resources#699</a
+                >
+              </p>
+
+              <p class="oss-item">
+                <span class="badge badge-mr"> MR </span>
+                <span class="repo-name">resources</span>
+                <a
+                  href="https://gitlab.gnome.org/GNOME/Incubator/resources/-/merge_requests/706"
+                  >Add Phosh/Linux Mobile AppIDs in APP_ID_BLOCKLIST</a
+                >
+              </p>
+
+              <p class="oss-item">
+                <span class="badge badge-mr"> MR </span>
+                <span class="repo-name">gnome-music</span>
+                <a
+                  href="https://gitlab.gnome.org/GNOME/gnome-music/-/merge_requests/486"
+                  >songsview: fix a TypeError</a
+                >
+              </p>
             </div>
-        </footer>
+
+            <div class="oss-project mb-40">
+              <h3>Phosh <span class="count">1</span></h3>
+
+              <p class="oss-item">
+                <span class="badge badge-issue"> Issue </span>
+                <span class="repo-name">phosh</span>
+                <a
+                  href="https://gitlab.gnome.org/World/Phosh/phosh/-/work_items/1337"
+                  >&quot;Uninstall&quot; action does nothing for a web app
+                  installed with Gnome Web</a
+                >
+              </p>
+            </div>
+
+            <div class="oss-project mb-40">
+              <h3>Nura <span class="count">3</span></h3>
+
+              <p class="oss-item">
+                <span class="badge badge-issue"> Issue </span>
+                <span class="repo-name">pmaports</span>
+                <a
+                  href="https://gitlab.postmarketos.org/postmarketOS/pmaports/-/work_items/4797"
+                  >Empty applications list in GNOME Settings and Ressources (at
+                  least)</a
+                >
+
+                → fixed by
+                <a
+                  class="related-link"
+                  href="https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/106204"
+                  >aports!106204</a
+                >
+              </p>
+
+              <p class="oss-item">
+                <span class="badge badge-mr"> MR </span>
+                <span class="repo-name">pmaports</span>
+                <a
+                  href="https://gitlab.postmarketos.org/postmarketOS/pmaports/-/merge_requests/9153"
+                  >main/postmarketos-config-nftables: add rule for localsend</a
+                >
+              </p>
+
+              <p class="oss-item">
+                <span class="badge badge-issue"> Issue </span>
+                <span class="repo-name">duranium-build</span>
+                <a
+                  href="https://gitlab.postmarketos.org/postmarketOS/pmaports/-/work_items/4767"
+                  >udisks/phosh prompting to open sysext and confext loopback
+                  devices on boot</a
+                >
+              </p>
+            </div>
+
+            <div class="oss-project mb-40">
+              <h3>Alpine Linux <span class="count">1</span></h3>
+
+              <p class="oss-item">
+                <span class="badge badge-mr"> MR </span>
+                <span class="repo-name">aports</span>
+                <a
+                  href="https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/106204"
+                  >community/gnome-control-center: depend on malcontent</a
+                >
+
+                → fixes
+                <a
+                  class="related-link"
+                  href="https://gitlab.postmarketos.org/postmarketOS/pmaports/-/work_items/4797"
+                  >pmaports#4797</a
+                >
+              </p>
+            </div>
+          </section>
+        </section>
+      </main>
+
+      <footer id="footer" class="section section-bg">
+        <p>© 2027 Hugo Posnic, All rights reserved.</p>
+        <div class="socials">
+          <a
+            rel="me"
+            href="https://mastodon.social/@hugoposnic"
+            target="_blank"
+            rel="noopener"
+            ><img
+              src="/assets/img/social/mastodon.svg"
+              height="24"
+              width="24"
+              alt="Mastodon"
+          /></a>
+          <a
+            href="https://www.linkedin.com/in/hugoposnic"
+            target="_blank"
+            rel="noopener"
+            ><img
+              src="/assets/img/social/linkedin.svg"
+              height="24"
+              width="24"
+              alt="LinkedIn"
+          /></a>
+          <a
+            href="https://codeberg.org/hugoposnic"
+            target="_blank"
+            rel="noopener"
+            ><img
+              src="/assets/img/social/codeberg.svg"
+              height="24"
+              width="24"
+              alt="Codeberg"
+          /></a>
+          <a href="https://gitlab.com/Huluti/" target="_blank" rel="noopener"
+            ><img
+              src="/assets/img/social/gitlab.svg"
+              height="24"
+              width="24"
+              alt="Gitlab"
+          /></a>
+          <a href="https://github.com/Huluti" target="_blank" rel="noopener"
+            ><img
+              src="/assets/img/social/github.svg"
+              height="24"
+              width="24"
+              alt="GitHub"
+          /></a>
+        </div>
+      </footer>
     </div>
-</body>
+    <script>
+      (function () {
+        var header = document.getElementById("header");
+        var onScroll = function () {
+          header.classList.toggle("scrolled", window.scrollY > 10);
+        };
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+      })();
+    </script>
+  </body>
 </html>

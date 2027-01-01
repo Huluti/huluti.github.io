@@ -8,7 +8,25 @@ title: Contact
 </section>
 
 <section class="section">
-    <p class="mb-40">Don't hesitate to contact me if you'd like to discuss a project, or learn more about me.</p>
-
-    <a href="mailto:hugo.posnic@protonmail.com" class="btn">👋 Drop me a mail!</a>
+    <div class="contact-card">
+        <p><span class="status-pill"><span class="status-dot"></span>Available for new projects</span></p>
+        <p>Don't hesitate to contact me if you'd like to discuss a project, or learn more about me.</p>
+        <a href="mailto:hugo.posnic@protonmail.com" class="btn">👋 Drop me a mail!</a>
+        <p class="contact-mail">
+            hugo.posnic@protonmail.com
+            <button id="copy-mail" type="button" aria-label="Copy email address" title="Copy email address">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            </button>
+        </p>
+    </div>
 </section>
+
+<script>
+    document.getElementById("copy-mail").addEventListener("click", function () {
+        var btn = this;
+        navigator.clipboard.writeText("hugo.posnic@protonmail.com").then(function () {
+            btn.classList.add("copied");
+            setTimeout(function () { btn.classList.remove("copied"); }, 1500);
+        });
+    });
+</script>

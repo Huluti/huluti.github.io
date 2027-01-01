@@ -8,14 +8,23 @@ title: Open Source Work
 </section>
 
 <section id="contributions" class="section">
+    {% set topicsList = contributions.items | uniqueTopics %}
+    {% if topicsList.length > 1 %}
+        <nav class="toc mb-40" aria-label="Topics">
+            {% for topicName in topicsList %}
+                <a href="#{{ topicName | slug }}">{{ topicName }}</a>
+            {% endfor %}
+        </nav>
+    {% endif %}
+
     {% for topicName, topicItems in contributions.items | groupby("topic") %}
         <section id="{{ topicName | slug }}" class="mb-40">
             <h2>{{ topicName }}</h2>
             {% for projectName, projectItems in topicItems | groupby("project") %}
-                <div class="mb-40">
-                    <h3>{{ projectName }}</h3>
+                <div class="oss-project mb-40">
+                    <h3>{{ projectName }} <span class="count">{{ projectItems | length }}</span></h3>
                     {% for item in projectItems %}
-                        <p class="mb-20">
+                        <p class="oss-item">
                             <span class="badge badge-{{ item.type }}">
                                 {{ "Issue" if item.type == "issue" else "MR" }}
                             </span>

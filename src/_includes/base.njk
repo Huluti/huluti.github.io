@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hugo Posnic - {{ title }} </title>
+    <title>Hugo Posnic - {{ title }}</title>
     {% set description = headline or "Portfolio of Hugo Posnic, independent developer in Toulouse." %}
     <meta name="description" content="{{ description }}">
     <meta property="og:title" content="Hugo Posnic - {{ title }}">
@@ -22,14 +22,17 @@
     <link rel="alternate" hreflang="fr" href="https://hugo-posnic.fr/">
 </head>
 <body>
+    <a href="#content" class="skip-link">Skip to content</a>
     <div id="wrapper">
-        <header id="header" class="section section-bg">
+        <header id="header" class="section section-bg {% if home %}home-header{% endif %}">
             <h1><a href="/">Hugo Posnic</a></h1>
-            <ul>
-                <li><a href="/#projets">Projects</a></li>
-                <li><a href="/open-source">Open Source</a></li>
-                <li><a href="/contact">Contact</a></li>
-            </ul>
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="/#projets" {% if page.url == "/" %}aria-current="page"{% endif %}>Projects</a></li>
+                    <li><a href="/open-source" {% if page.url == "/open-source/" %}aria-current="page"{% endif %}>Open Source</a></li>
+                    <li><a href="/contact" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a></li>
+                </ul>
+            </nav>
         </header>
 
         <main id="content">
@@ -38,7 +41,7 @@
 
         <footer id="footer" class="section section-bg">
             <p>© {{ currentYear }} Hugo Posnic, All rights reserved.</p>
-            <div>
+            <div class="socials">
                 <a rel="me" href="https://mastodon.social/@hugoposnic" target="_blank" rel="noopener"><img src="/assets/img/social/mastodon.svg" height="24" width="24" alt="Mastodon"></a>
                 <a href="https://www.linkedin.com/in/hugoposnic" target="_blank" rel="noopener"><img src="/assets/img/social/linkedin.svg" height="24" width="24" alt="LinkedIn"></a>
                 <a href="https://codeberg.org/hugoposnic" target="_blank" rel="noopener"><img src="/assets/img/social/codeberg.svg" height="24" width="24" alt="Codeberg"></a>
@@ -47,5 +50,15 @@
             </div>
         </footer>
     </div>
+    <script>
+        (function () {
+            var header = document.getElementById("header");
+            var onScroll = function () {
+                header.classList.toggle("scrolled", window.scrollY > 10);
+            };
+            window.addEventListener("scroll", onScroll, { passive: true });
+            onScroll();
+        })();
+    </script>
 </body>
 </html>
