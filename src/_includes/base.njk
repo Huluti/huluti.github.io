@@ -5,9 +5,15 @@
     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Hugo Posnic - {{ title }} </title>
-    {% if headline %}
-        <meta name="description" content="{{ headline }}">
-    {% endif %}
+    {% set description = headline or "Portfolio of Hugo Posnic, independent developer in Toulouse." %}
+    <meta name="description" content="{{ description }}">
+    <meta property="og:title" content="Hugo Posnic - {{ title }}">
+    <meta property="og:description" content="{{ description }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hugo-posnic.fr{{ page.url }}">
+    <meta property="og:image" content="https://hugo-posnic.fr/assets/img/favicon.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#5199eb">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
@@ -31,13 +37,13 @@
         </main>
 
         <footer id="footer" class="section section-bg">
-            <p>© 2026 Hugo Posnic, All rights reserved.</p>
+            <p>© {{ currentYear }} Hugo Posnic, All rights reserved.</p>
             <div>
-                <a rel="me" href="https://mastodon.social/@hugoposnic" target="_blank"><img src="/assets/img/social/mastodon.svg" height="24" width="24" alt="Mastodon"></a>
-                <a href="https://www.linkedin.com/in/hugoposnic" target="_blank"><img src="/assets/img/social/linkedin.svg" height="24" width="24" alt="LinkedIn"></a>
-                <a href="https://codeberg.org/hugoposnic" target="_blank"><img src="/assets/img/social/codeberg.svg" height="24" width="24" alt="Codeberg"></a>
-                <a href="https://gitlab.com/Huluti/" target="_blank"><img src="/assets/img/social/gitlab.svg" height="24" width="24" alt="Gitlab"></a>
-                <a href="https://github.com/Huluti" target="_blank"><img src="/assets/img/social/github.svg" height="24" width="24" alt="GitHub"></a>
+                <a rel="me" href="https://mastodon.social/@hugoposnic" target="_blank" rel="noopener"><img src="/assets/img/social/mastodon.svg" height="24" width="24" alt="Mastodon"></a>
+                <a href="https://www.linkedin.com/in/hugoposnic" target="_blank" rel="noopener"><img src="/assets/img/social/linkedin.svg" height="24" width="24" alt="LinkedIn"></a>
+                <a href="https://codeberg.org/hugoposnic" target="_blank" rel="noopener"><img src="/assets/img/social/codeberg.svg" height="24" width="24" alt="Codeberg"></a>
+                <a href="https://gitlab.com/Huluti/" target="_blank" rel="noopener"><img src="/assets/img/social/gitlab.svg" height="24" width="24" alt="Gitlab"></a>
+                <a href="https://github.com/Huluti" target="_blank" rel="noopener"><img src="/assets/img/social/github.svg" height="24" width="24" alt="GitHub"></a>
             </div>
         </footer>
     </div>

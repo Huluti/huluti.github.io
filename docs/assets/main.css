@@ -132,6 +132,43 @@ table {
 
 :root {
   --primary-color: #5199eb;
+  --bg-color: #ffffff;
+  --bg-alt-color: #f9f9f9;
+  --text-color: #454545;
+  --muted-color: #888888;
+  --card-color: #ffffff;
+  --chip-bg: #f2f2f2;
+  --tag-main-bg: #deebff;
+  --tag-main-color: #2b6cd4;
+  --hr-color: #f2f2f2;
+  --link-underline: #cccccc;
+  --card-shadow:
+    rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+  --card-shadow-hover:
+    rgba(0, 0, 0, 0.08) 0px 12px 32px 0px, rgba(0, 0, 0, 0.12) 0px 0px 0px 1px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #121417;
+    --bg-alt-color: #1a1d21;
+    --text-color: #e6e6e6;
+    --muted-color: #9a9a9a;
+    --card-color: #1f2328;
+    --chip-bg: #2a2e33;
+    --tag-main-bg: #1e3a5f;
+    --tag-main-color: #8ec2ff;
+    --hr-color: #2a2e33;
+    --link-underline: #555555;
+    --card-shadow:
+      rgba(0, 0, 0, 0.4) 0px 6px 24px 0px, rgba(0, 0, 0, 0.5) 0px 0px 0px 1px;
+    --card-shadow-hover:
+      rgba(0, 0, 0, 0.5) 0px 12px 32px 0px, rgba(0, 0, 0, 0.6) 0px 0px 0px 1px;
+  }
+
+  #footer a img {
+    filter: invert(1);
+  }
 }
 
 html,
@@ -152,9 +189,10 @@ html {
 
 body {
   height: 100%;
-  background-color: #ffffff;
-  color: #454545;
+  background-color: var(--bg-color);
+  color: var(--text-color);
   font-family: "Poppins", sans-serif;
+  line-height: 1.5;
   scroll-behavior: smooth;
 }
 
@@ -169,7 +207,7 @@ body {
 }
 
 .section-bg {
-  background-color: #f9f9f9;
+  background-color: var(--bg-alt-color);
 }
 
 /* Menu */
@@ -278,14 +316,19 @@ body {
   flex-direction: column;
   gap: 20px;
   padding: 20px;
-  color: #454545;
-  background-color: #ffffff;
-  transition: background-color 0.2s;
-  color: #454545;
-  box-shadow:
-    rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
-    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+  color: var(--text-color);
+  background-color: var(--card-color);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    background-color 0.2s;
+  box-shadow: var(--card-shadow);
   border-radius: 8px;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-shadow-hover);
+  }
 }
 
 .project .project-tags {
@@ -298,13 +341,13 @@ body {
   padding: 5px;
   font-size: 14px;
   border-radius: 4px;
-  background-color: #f2f2f2;
+  background-color: var(--chip-bg);
   font-weight: bold;
 }
 
 .project .project-tags .tag.tag-main {
-  background-color: #deebff;
-  color: #4b91ff;
+  background-color: var(--tag-main-bg);
+  color: var(--tag-main-color);
 }
 
 .project .project-tags .tag.tag-success {
@@ -346,8 +389,8 @@ body {
   span {
     padding: 5px 10px;
     border-radius: 20px;
-    background-color: #deebff;
-    color: #4b91ff;
+    background-color: var(--tag-main-bg);
+    color: var(--tag-main-color);
     font-size: 18px;
     font-weight: bold;
   }
@@ -388,8 +431,15 @@ body {
 #footer a {
   margin-left: 20px;
   text-decoration: none;
-  color: initial;
+  color: var(--text-color);
+  transition: opacity 0.2s;
+
+  &:hover {
+    opacity: 0.6;
+  }
 }
+
+/* Social icons are black SVGs loaded via <img>: invert them in dark mode */
 
 /* Various */
 
@@ -398,7 +448,7 @@ hr {
   margin: 30px 0;
   width: 100%;
   height: 1px;
-  background-color: #f2f2f2;
+  background-color: var(--hr-color);
 }
 
 img {
@@ -426,7 +476,7 @@ a {
   font-weight: bold;
   text-decoration-thickness: 0.14em;
   text-underline-offset: 0.24em;
-  text-decoration-color: #ccc;
+  text-decoration-color: var(--link-underline);
   transition: text-decoration-color 1s ease-in-out;
 
   &:hover {
@@ -468,8 +518,8 @@ b {
   border-radius: 20px;
   font-size: 0.8em;
   font-weight: bold;
-  background-color: #454545;
-  color: #ffffff;
+  background-color: var(--text-color);
+  color: var(--bg-color);
 
   &.badge-issue {
     background-color: #f0883e;
@@ -483,7 +533,7 @@ b {
 .repo-name {
   font-family: monospace;
   font-size: 0.9em;
-  color: #888888;
+  color: var(--muted-color);
   margin: 0 4px;
 }
 
@@ -519,8 +569,8 @@ a.btn {
 }
 
 .btn-alt {
-  background-color: #454545;
-  color: #ffffff;
+  background-color: var(--text-color);
+  color: var(--bg-color);
 }
 
 .btn-white {
@@ -531,7 +581,7 @@ a.btn {
 
 .btn-alt:hover {
   background-color: transparent;
-  color: #454545;
+  color: var(--text-color);
 }
 
 .btn-white:hover {
@@ -579,7 +629,7 @@ a.btn {
   }
 
   #content-header h2 {
-    font-size: 48px;
+    font-size: 30px;
   }
 
   #content-header a {
@@ -607,21 +657,6 @@ a.btn {
 }
 
 @media only screen and (max-width: 480px) {
-  #content-header #skills {
-    margin-bottom: 0;
-    flex-direction: column;
-  }
-
-  #content-header #skills ul {
-    margin-right: 0;
-    margin-bottom: 40px;
-  }
-
-  input[type="email"],
-  input[type="text"] {
-    width: 300px;
-  }
-
   .btn {
     min-width: 100px;
   }
@@ -631,10 +666,5 @@ a.btn {
   .section {
     padding-left: 20px;
     padding-right: 20px;
-  }
-
-  input[type="email"],
-  input[type="text"] {
-    width: 250px;
   }
 }
